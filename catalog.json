@@ -1,0 +1,1698 @@
+[
+  {
+    "id": "29a4dd25a514822934bb8c3dfe91ad3a531f1454d3edd3ae0707f6e3c5119927",
+    "resource": "Sherlock Holmes",
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "artist": "Sidney Paget",
+    "source": 1661,
+    "artSource": 48320,
+    "chapters": [
+      "I. A SCANDAL IN BOHEMIA",
+      "II. THE RED-HEADED LEAGUE",
+      "III. A CASE OF IDENTITY",
+      "IV. THE BOSCOMBE VALLEY MYSTERY",
+      "V. THE FIVE ORANGE PIPS",
+      "VI. THE MAN WITH THE TWISTED LIP",
+      "VII. THE ADVENTURE OF THE BLUE CARBUNCLE",
+      "VIII. THE ADVENTURE OF THE SPECKLED BAND",
+      "IX. THE ADVENTURE OF THE ENGINEER’S THUMB",
+      "X. THE ADVENTURE OF THE NOBLE BACHELOR",
+      "XI. THE ADVENTURE OF THE BERYL CORONET",
+      "XII. THE ADVENTURE OF THE COPPER BEECHES"
+    ],
+    "images": [
+      [
+        "art1-1.jpeg",
+        "art1-2.jpeg"
+      ],
+      [
+        "art2-1.jpeg",
+        "art2-2.jpeg"
+      ],
+      [
+        "art3-1.jpeg",
+        "art3-2.jpeg"
+      ],
+      [
+        "art4-1.jpeg",
+        "art4-2.jpeg"
+      ],
+      [
+        "art5-1.jpeg"
+      ],
+      [
+        "art6-1.jpeg"
+      ],
+      [
+        "art7-1.jpeg"
+      ],
+      [
+        "art8-1.jpeg"
+      ],
+      [
+        "art9-1.jpeg"
+      ],
+      [
+        "art10-1.jpeg"
+      ],
+      [
+        "art11-1.jpeg"
+      ],
+      [
+        "art12-1.jpeg"
+      ]
+    ],
+    "words": 104351,
+    "version": 1,
+    "bytes": 1732787
+  },
+  {
+    "id": "13d320271d575f40ca846a6844933c704a7aeac8130c9f156a446cddea47a2e0",
+    "resource": "Treasure Island",
+    "title": "Treasure Island",
+    "author": "Robert Louis Stevenson",
+    "artist": "Louis Rhead",
+    "source": 120,
+    "artSource": 120,
+    "chapters": [
+      "I The Old Sea-dog at the “Admiral Benbow”",
+      "II Black Dog Appears and Disappears",
+      "III The Black Spot",
+      "IV The Sea-chest",
+      "V The Last of the Blind Man",
+      "VI The Captain’s Papers",
+      "VII I Go to Bristol",
+      "VIII At the Sign of the Spy-glass",
+      "IX Powder and Arms",
+      "X The Voyage",
+      "XI What I Heard in the Apple-Barrel",
+      "XII Council of War",
+      "XIII How I Began My Shore Adventure",
+      "XIV The First Blow",
+      "XV The Man of the Island",
+      "XVI Narrative Continued by the Doctor: How the Ship Was Abandoned",
+      "XVII Narrative Continued by the Doctor: The Jolly-boat’s Last Trip",
+      "XVIII Narrative Continued by the Doctor: End of the First Day’s Fighting",
+      "XIX Narrative Resumed by Jim Hawkins: The Garrison in the Stockade",
+      "XX Silver’s Embassy",
+      "XXI The Attack",
+      "XXII How I Began My Sea Adventure",
+      "XXIII The Ebb-tide Runs",
+      "XXIV The Cruise of the Coracle",
+      "XXV I Strike the Jolly Roger",
+      "XXVI Israel Hands",
+      "XXVII “Pieces of Eight”",
+      "XXVIII In the Enemy’s Camp",
+      "XXIX The Black Spot Again",
+      "XXX On Parole",
+      "XXXI The Treasure-hunt—Flint’s Pointer",
+      "XXXII The Treasure-hunt—The Voice Among the Trees",
+      "XXXIII The Fall of a Chieftain",
+      "XXXIV And Last"
+    ],
+    "images": [
+      [
+        "art1-1.jpeg",
+        "art1-2.jpeg"
+      ],
+      [
+        "art2-1.jpeg",
+        "art2-2.jpeg"
+      ],
+      [
+        "art3-1.jpeg",
+        "art3-2.jpeg"
+      ],
+      [
+        "art4-1.jpeg",
+        "art4-2.jpeg"
+      ],
+      [
+        "art5-1.jpeg",
+        "art5-2.jpeg"
+      ],
+      [
+        "art6-1.jpeg",
+        "art6-2.jpeg",
+        "art6-3.jpeg"
+      ],
+      [
+        "art7-1.jpeg",
+        "art7-2.jpeg"
+      ],
+      [
+        "art8-1.jpeg",
+        "art8-2.jpeg"
+      ],
+      [
+        "art9-1.jpeg",
+        "art9-2.jpeg"
+      ],
+      [
+        "art10-1.jpeg",
+        "art10-2.jpeg"
+      ],
+      [
+        "art11-1.jpeg",
+        "art11-2.jpeg"
+      ],
+      [
+        "art12-1.jpeg",
+        "art12-2.jpeg",
+        "art12-3.jpeg"
+      ],
+      [
+        "art13-1.jpeg",
+        "art13-2.jpeg"
+      ],
+      [
+        "art14-1.jpeg",
+        "art14-2.jpeg",
+        "art14-3.jpeg"
+      ],
+      [
+        "art15-1.jpeg",
+        "art15-2.jpeg",
+        "art15-3.jpeg"
+      ],
+      [
+        "art16-1.jpeg",
+        "art16-2.jpeg"
+      ],
+      [
+        "art17-1.jpeg",
+        "art17-2.jpeg"
+      ],
+      [
+        "art18-1.jpeg",
+        "art18-2.jpeg"
+      ],
+      [
+        "art19-1.jpeg",
+        "art19-2.jpeg"
+      ],
+      [
+        "art20-1.jpeg"
+      ],
+      [
+        "art21-1.jpeg",
+        "art21-2.jpeg",
+        "art21-3.jpeg"
+      ],
+      [
+        "art22-1.jpeg",
+        "art22-2.jpeg"
+      ],
+      [
+        "art23-1.jpeg",
+        "art23-2.jpeg"
+      ],
+      [
+        "art24-1.jpeg",
+        "art24-2.jpeg"
+      ],
+      [
+        "art25-1.jpeg",
+        "art25-2.jpeg"
+      ],
+      [
+        "art26-1.jpeg",
+        "art26-2.jpeg",
+        "art26-3.jpeg"
+      ],
+      [
+        "art27-1.jpeg",
+        "art27-2.jpeg",
+        "art27-3.jpeg"
+      ],
+      [
+        "art28-1.jpeg",
+        "art28-2.jpeg"
+      ],
+      [
+        "art29-1.jpeg",
+        "art29-2.jpeg"
+      ],
+      [
+        "art30-1.jpeg",
+        "art30-2.jpeg"
+      ],
+      [
+        "art31-1.jpeg",
+        "art31-2.jpeg"
+      ],
+      [
+        "art32-1.jpeg",
+        "art32-2.jpeg"
+      ],
+      [
+        "art33-1.jpeg",
+        "art33-2.jpeg"
+      ],
+      [
+        "art34-1.jpeg",
+        "art34-2.jpeg"
+      ]
+    ],
+    "words": 67655,
+    "version": 1,
+    "bytes": 15589676
+  },
+  {
+    "id": "ee39981670ab9ab23308df45b9647ef18a019f2d357ed87304bdf019c1497f76",
+    "resource": "Pride and Prejudice",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "artist": "Hugh Thomson",
+    "source": 1342,
+    "artSource": 1342,
+    "chapters": [
+      "Chapter 1",
+      "Chapter 2",
+      "Chapter 3",
+      "Chapter 4",
+      "Chapter 5",
+      "Chapter 6",
+      "Chapter 7",
+      "Chapter 8",
+      "Chapter 9",
+      "Chapter 10",
+      "Chapter 11",
+      "Chapter 12",
+      "Chapter 13",
+      "Chapter 14",
+      "Chapter 15",
+      "Chapter 16",
+      "Chapter 17",
+      "Chapter 18",
+      "Chapter 19",
+      "Chapter 20",
+      "Chapter 21",
+      "Chapter 22",
+      "Chapter 23",
+      "Chapter 24",
+      "Chapter 25",
+      "Chapter 26",
+      "Chapter 27",
+      "Chapter 28",
+      "Chapter 29",
+      "Chapter 30",
+      "Chapter 31",
+      "Chapter 32",
+      "Chapter 33",
+      "Chapter 34",
+      "Chapter 35",
+      "Chapter 36",
+      "Chapter 37",
+      "Chapter 38",
+      "Chapter 39",
+      "Chapter 40",
+      "Chapter 41",
+      "Chapter 42",
+      "Chapter 43",
+      "Chapter 44",
+      "Chapter 45",
+      "Chapter 46",
+      "Chapter 47",
+      "Chapter 48",
+      "Chapter 49",
+      "Chapter 50",
+      "Chapter 51",
+      "Chapter 52",
+      "Chapter 53",
+      "Chapter 54",
+      "Chapter 55",
+      "Chapter 56",
+      "Chapter 57",
+      "Chapter 58",
+      "Chapter 59",
+      "Chapter 60",
+      "Chapter 61"
+    ],
+    "images": [
+      [
+        "art1-1.jpeg",
+        "art1-2.jpeg",
+        "art1-3.jpeg"
+      ],
+      [
+        "art2-1.jpeg",
+        "art2-2.jpeg"
+      ],
+      [
+        "art3-1.jpeg",
+        "art3-2.jpeg",
+        "art3-3.jpeg"
+      ],
+      [
+        "art4-1.jpeg"
+      ],
+      [
+        "art5-1.jpeg",
+        "art5-2.jpeg",
+        "art5-3.jpeg"
+      ],
+      [
+        "art6-1.jpeg",
+        "art6-2.jpeg"
+      ],
+      [
+        "art7-1.jpeg",
+        "art7-2.jpeg",
+        "art7-3.jpeg"
+      ],
+      [
+        "art8-1.jpeg"
+      ],
+      [
+        "art9-1.jpeg"
+      ],
+      [
+        "art10-1.jpeg",
+        "art10-2.jpeg"
+      ],
+      [
+        "art11-1.jpeg"
+      ],
+      [
+        "art12-1.jpeg",
+        "art12-2.png"
+      ],
+      [
+        "art13-1.jpeg"
+      ],
+      [
+        "art14-1.jpeg",
+        "art14-2.jpeg"
+      ],
+      [
+        "art15-1.jpeg"
+      ],
+      [
+        "art16-1.jpeg",
+        "art16-2.jpeg"
+      ],
+      [
+        "art17-1.jpeg"
+      ],
+      [
+        "art18-1.jpeg",
+        "art18-2.jpeg"
+      ],
+      [
+        "art19-1.jpeg"
+      ],
+      [
+        "art20-1.jpeg",
+        "art20-2.jpeg"
+      ],
+      [
+        "art21-1.jpeg",
+        "art21-2.jpeg"
+      ],
+      [
+        "art22-1.jpeg",
+        "art22-2.jpeg"
+      ],
+      [
+        "art23-1.jpeg",
+        "art23-2.jpeg"
+      ],
+      [
+        "art24-1.jpeg"
+      ],
+      [
+        "art25-1.jpeg",
+        "art25-2.jpeg"
+      ],
+      [
+        "art26-1.jpeg"
+      ],
+      [
+        "art27-1.jpeg"
+      ],
+      [
+        "art28-1.jpeg",
+        "art28-2.jpeg"
+      ],
+      [
+        "art29-1.jpeg"
+      ],
+      [
+        "art30-1.jpeg",
+        "art30-2.jpeg",
+        "art30-3.jpeg"
+      ],
+      [
+        "art31-1.jpeg"
+      ],
+      [
+        "art32-1.jpeg",
+        "art32-2.jpeg"
+      ],
+      [
+        "art33-1.jpeg"
+      ],
+      [
+        "art34-1.jpeg"
+      ],
+      [
+        "art35-1.jpeg"
+      ],
+      [
+        "art36-1.jpeg",
+        "art36-2.png",
+        "art36-3.jpeg"
+      ],
+      [
+        "art37-1.jpeg",
+        "art37-2.jpeg"
+      ],
+      [
+        "art38-1.jpeg",
+        "art38-2.jpeg"
+      ],
+      [
+        "art39-1.jpeg"
+      ],
+      [
+        "art40-1.jpeg",
+        "art40-2.jpeg"
+      ],
+      [
+        "art41-1.jpeg",
+        "art41-2.jpeg"
+      ],
+      [
+        "art42-1.jpeg"
+      ],
+      [
+        "art43-1.jpeg"
+      ],
+      [
+        "art44-1.jpeg",
+        "art44-2.jpeg"
+      ],
+      [
+        "art45-1.jpeg"
+      ],
+      [
+        "art46-1.jpeg",
+        "art46-2.jpeg"
+      ],
+      [
+        "art47-1.jpeg"
+      ],
+      [
+        "art48-1.jpeg",
+        "art48-2.jpeg"
+      ],
+      [
+        "art49-1.jpeg",
+        "art49-2.jpeg"
+      ],
+      [
+        "art50-1.jpeg"
+      ],
+      [
+        "art51-1.jpeg"
+      ],
+      [
+        "art52-1.jpeg",
+        "art52-2.png"
+      ],
+      [
+        "art53-1.jpeg"
+      ],
+      [
+        "art54-1.jpeg",
+        "art54-2.jpeg"
+      ],
+      [
+        "art55-1.jpeg"
+      ],
+      [
+        "art56-1.jpeg",
+        "art56-2.jpeg"
+      ],
+      [
+        "art57-1.jpeg"
+      ],
+      [
+        "art58-1.jpeg"
+      ],
+      [
+        "art59-1.jpeg"
+      ],
+      [
+        "art60-1.jpeg"
+      ],
+      [
+        "art61-1.jpeg",
+        "art61-2.jpeg",
+        "art61-3.jpeg"
+      ]
+    ],
+    "words": 121545,
+    "version": 1,
+    "bytes": 24038813
+  },
+  {
+    "id": "1d69c7681fd3644f35f9f7e33b150fcbb3e5196f14331bd20bfb5259a9179de9",
+    "resource": "A Christmas Carol",
+    "title": "A Christmas Carol",
+    "author": "Charles Dickens",
+    "artist": "Arthur Rackham",
+    "source": 24022,
+    "artSource": 24022,
+    "chapters": [
+      "STAVE ONE — Marley's Ghost",
+      "STAVE TWO — The First Of The Three Spirits",
+      "STAVE THREE — The Second Of The Three Spirits",
+      "STAVE FOUR — The Last Of The Spirits",
+      "STAVE FIVE — The End Of It"
+    ],
+    "images": [
+      [
+        "art1-1.jpeg",
+        "art1-2.jpeg",
+        "art1-3.jpeg",
+        "art1-4.jpeg",
+        "art1-5.jpeg",
+        "art1-6.jpeg",
+        "art1-7.jpeg",
+        "art1-8.jpeg",
+        "art1-9.jpeg"
+      ],
+      [
+        "art2-1.jpeg",
+        "art2-2.jpeg",
+        "art2-3.jpeg",
+        "art2-4.jpeg",
+        "art2-5.jpeg",
+        "art2-6.jpeg",
+        "art2-7.jpeg"
+      ],
+      [
+        "art3-1.jpeg",
+        "art3-2.jpeg",
+        "art3-3.jpeg",
+        "art3-4.jpeg",
+        "art3-5.jpeg",
+        "art3-6.jpeg"
+      ],
+      [
+        "art4-1.jpeg",
+        "art4-2.jpeg",
+        "art4-3.jpeg"
+      ],
+      [
+        "art5-1.jpeg",
+        "art5-2.jpeg",
+        "art5-3.jpeg",
+        "art5-4.jpeg"
+      ]
+    ],
+    "words": 28408,
+    "version": 1,
+    "bytes": 1320591
+  },
+  {
+    "id": "8cbb2b723112d92e99797f98b8134037d042ba95c090196dceb4ac9a6f045f8a",
+    "resource": "The Wizard of Oz",
+    "title": "The Wonderful Wizard of Oz",
+    "author": "L. Frank Baum",
+    "artist": "W. W. Denslow",
+    "source": 55,
+    "artSource": 43936,
+    "chapters": [
+      "Chapter I The Cyclone",
+      "Chapter II The Council with the Munchkins",
+      "Chapter III How Dorothy Saved the Scarecrow",
+      "Chapter IV The Road Through the Forest",
+      "Chapter V The Rescue of the Tin Woodman",
+      "Chapter VI The Cowardly Lion",
+      "Chapter VII The Journey to the Great Oz",
+      "Chapter VIII The Deadly Poppy Field",
+      "Chapter IX The Queen of the Field Mice",
+      "Chapter X The Guardian of the Gate",
+      "Chapter XI The Wonderful City of Oz",
+      "Chapter XII The Search for the Wicked Witch",
+      "Chapter XIII The Rescue",
+      "Chapter XIV The Winged Monkeys",
+      "Chapter XV The Discovery of Oz, the Terrible",
+      "Chapter XVI The Magic Art of the Great Humbug",
+      "Chapter XVII How the Balloon Was Launched",
+      "Chapter XVIII Away to the South",
+      "Chapter XIX Attacked by the Fighting Trees",
+      "Chapter XX The Dainty China Country",
+      "Chapter XXI The Lion Becomes the King of Beasts",
+      "Chapter XXII The Country of the Quadlings",
+      "Chapter XXIII Glinda The Good Witch Grants Dorothy’s Wish",
+      "Chapter XXIV Home Again"
+    ],
+    "images": [
+      [
+        "art1-1.jpeg",
+        "art1-2.jpeg",
+        "art1-3.jpeg",
+        "art1-4.jpeg",
+        "art1-5.jpeg"
+      ],
+      [
+        "art2-1.jpeg",
+        "art2-2.jpeg",
+        "art2-3.jpeg",
+        "art2-4.jpeg",
+        "art2-5.jpeg",
+        "art2-6.jpeg",
+        "art2-7.jpeg",
+        "art2-8.jpeg"
+      ],
+      [
+        "art3-1.jpeg",
+        "art3-2.jpeg",
+        "art3-3.jpeg",
+        "art3-4.jpeg",
+        "art3-5.jpeg",
+        "art3-6.jpeg",
+        "art3-7.jpeg"
+      ],
+      [
+        "art4-1.jpeg",
+        "art4-2.jpeg",
+        "art4-3.jpeg",
+        "art4-4.jpeg",
+        "art4-5.jpeg"
+      ],
+      [
+        "art5-1.jpeg",
+        "art5-2.jpeg",
+        "art5-3.jpeg",
+        "art5-4.jpeg",
+        "art5-5.jpeg",
+        "art5-6.jpeg",
+        "art5-7.jpeg"
+      ],
+      [
+        "art6-1.jpeg",
+        "art6-2.jpeg",
+        "art6-3.jpeg",
+        "art6-4.jpeg",
+        "art6-5.jpeg"
+      ],
+      [
+        "art7-1.jpeg",
+        "art7-2.jpeg",
+        "art7-3.jpeg",
+        "art7-4.jpeg",
+        "art7-5.jpeg",
+        "art7-6.jpeg",
+        "art7-7.jpeg"
+      ],
+      [
+        "art8-1.jpeg",
+        "art8-2.jpeg",
+        "art8-3.jpeg",
+        "art8-4.jpeg",
+        "art8-5.jpeg",
+        "art8-6.jpeg",
+        "art8-7.jpeg",
+        "art8-8.jpeg"
+      ],
+      [
+        "art9-1.jpeg",
+        "art9-2.jpeg",
+        "art9-3.jpeg",
+        "art9-4.jpeg",
+        "art9-5.jpeg",
+        "art9-6.jpeg"
+      ],
+      [
+        "art10-1.jpeg",
+        "art10-2.jpeg",
+        "art10-3.jpeg",
+        "art10-4.jpeg",
+        "art10-5.jpeg",
+        "art10-6.jpeg",
+        "art10-7.jpeg"
+      ],
+      [
+        "art11-1.jpeg",
+        "art11-2.jpeg",
+        "art11-3.jpeg",
+        "art11-4.jpeg",
+        "art11-5.jpeg",
+        "art11-6.jpeg",
+        "art11-7.jpeg",
+        "art11-8.jpeg",
+        "art11-9.jpeg",
+        "art11-10.jpeg",
+        "art11-11.jpeg"
+      ],
+      [
+        "art12-1.jpeg",
+        "art12-2.jpeg",
+        "art12-3.jpeg",
+        "art12-4.jpeg",
+        "art12-5.jpeg",
+        "art12-6.jpeg",
+        "art12-7.jpeg",
+        "art12-8.jpeg",
+        "art12-9.jpeg",
+        "art12-10.jpeg",
+        "art12-11.jpeg",
+        "art12-12.jpeg"
+      ],
+      [
+        "art13-1.jpeg",
+        "art13-2.jpeg",
+        "art13-3.jpeg",
+        "art13-4.jpeg"
+      ],
+      [
+        "art14-1.jpeg",
+        "art14-2.jpeg",
+        "art14-3.jpeg",
+        "art14-4.jpeg",
+        "art14-5.jpeg",
+        "art14-6.jpeg"
+      ],
+      [
+        "art15-1.jpeg",
+        "art15-2.jpeg",
+        "art15-3.jpeg",
+        "art15-4.jpeg",
+        "art15-5.jpeg",
+        "art15-6.jpeg",
+        "art15-7.jpeg",
+        "art15-8.jpeg",
+        "art15-9.jpeg"
+      ],
+      [
+        "art16-1.jpeg",
+        "art16-2.jpeg",
+        "art16-3.jpeg",
+        "art16-4.jpeg",
+        "art16-5.jpeg"
+      ],
+      [
+        "art17-1.jpeg",
+        "art17-2.jpeg",
+        "art17-3.jpeg",
+        "art17-4.jpeg"
+      ],
+      [
+        "art18-1.jpeg",
+        "art18-2.jpeg",
+        "art18-3.jpeg",
+        "art18-4.jpeg",
+        "art18-5.jpeg"
+      ],
+      [
+        "art19-1.jpeg",
+        "art19-2.jpeg",
+        "art19-3.jpeg",
+        "art19-4.jpeg"
+      ],
+      [
+        "art20-1.jpeg",
+        "art20-2.jpeg",
+        "art20-3.jpeg",
+        "art20-4.jpeg",
+        "art20-5.jpeg"
+      ],
+      [
+        "art21-1.jpeg",
+        "art21-2.jpeg",
+        "art21-3.jpeg"
+      ],
+      [
+        "art22-1.jpeg",
+        "art22-2.jpeg",
+        "art22-3.jpeg",
+        "art22-4.jpeg"
+      ],
+      [
+        "art23-1.jpeg",
+        "art23-2.jpeg",
+        "art23-3.jpeg",
+        "art23-4.jpeg",
+        "art23-5.jpeg"
+      ],
+      [
+        "art24-1.jpeg"
+      ]
+    ],
+    "words": 39109,
+    "version": 1,
+    "bytes": 10297689
+  },
+  {
+    "id": "771cea6f932f405868e76a55d91e28f192e6fd403fd902d1059567b547506c4e",
+    "resource": "Anne of Green Gables",
+    "title": "Anne of Green Gables",
+    "author": "L. M. Montgomery",
+    "artist": "M. A. and W. A. J. Claus",
+    "source": 64365,
+    "artSource": 64365,
+    "chapters": [
+      "CHAPTER I. MRS. RACHEL LYNDE IS SURPRISED",
+      "CHAPTER II. MATTHEW CUTHBERT IS SURPRISED",
+      "CHAPTER III. MARILLA CUTHBERT IS SURPRISED",
+      "CHAPTER IV. MORNING AT GREEN GABLES",
+      "CHAPTER V. ANNE’S HISTORY",
+      "CHAPTER VI. MARILLA MAKES UP HER MIND",
+      "CHAPTER VII. ANNE SAYS HER PRAYERS",
+      "CHAPTER VIII. ANNE’S BRINGING-UP IS BEGUN",
+      "CHAPTER IX. MRS. RACHEL LYNDE IS PROPERLY HORRIFIED",
+      "CHAPTER X. ANNE’S APOLOGY",
+      "CHAPTER XI. ANNE’S IMPRESSIONS OF SUNDAY-SCHOOL",
+      "CHAPTER XII. A SOLEMN VOW AND PROMISE",
+      "CHAPTER XIII. THE DELIGHTS OF ANTICIPATION",
+      "CHAPTER XIV. ANNE’S CONFESSION",
+      "CHAPTER XV. A TEMPEST IN THE SCHOOL TEAPOT",
+      "CHAPTER XVI. DIANA IS INVITED TO TEA WITH TRAGIC RESULTS",
+      "CHAPTER XVII. A NEW INTEREST IN LIFE",
+      "CHAPTER XVIII. ANNE TO THE RESCUE",
+      "CHAPTER XIX. A CONCERT, A CATASTROPHE, AND A CONFESSION",
+      "CHAPTER XX. A GOOD IMAGINATION GONE WRONG",
+      "CHAPTER XXI. A NEW DEPARTURE IN FLAVOURINGS",
+      "CHAPTER XXII. ANNE IS INVITED OUT TO TEA",
+      "CHAPTER XXIII. ANNE COMES TO GRIEF IN AN AFFAIR OF HONOUR",
+      "CHAPTER XXIV. MISS STACY AND HER PUPILS GET UP A CONCERT",
+      "CHAPTER XXV. MATTHEW INSISTS ON PUFFED SLEEVES",
+      "CHAPTER XXVI. THE STORY CLUB IS FORMED",
+      "CHAPTER XXVII. VANITY AND VEXATION OF SPIRIT",
+      "CHAPTER XXVIII. AN UNFORTUNATE LILY MAID",
+      "CHAPTER XXIX. AN EPOCH IN ANNE’S LIFE",
+      "CHAPTER XXX. THE QUEEN’S CLASS IS ORGANIZED",
+      "CHAPTER XXXI. WHERE THE BROOK AND RIVER MEET",
+      "CHAPTER XXXII. THE PASS LIST IS OUT",
+      "CHAPTER XXXIII. THE HOTEL CONCERT",
+      "CHAPTER XXXIV. A QUEEN’S GIRL",
+      "CHAPTER XXXV. THE WINTER AT QUEEN’S",
+      "CHAPTER XXXVI. THE GLORY AND THE DREAM",
+      "CHAPTER XXXVII. THE REAPER WHOSE NAME IS DEATH",
+      "CHAPTER XXXVIII. THE BEND IN THE ROAD"
+    ],
+    "images": [
+      [],
+      [],
+      [
+        "art3-1.jpeg"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "art9-1.jpeg"
+      ],
+      [],
+      [
+        "art11-1.jpeg"
+      ],
+      [],
+      [],
+      [],
+      [
+        "art15-1.jpeg"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [
+        "art23-1.jpeg"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [
+        "art28-1.jpeg"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [
+        "art33-1.jpeg"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [
+        "art38-1.jpeg"
+      ]
+    ],
+    "words": 101976,
+    "version": 1,
+    "bytes": 1755563
+  },
+  {
+    "id": "476b7ec98e56e5518415dc71846385a81d8e38bf567473f992b876150bfec3e0",
+    "resource": "Alice in Wonderland",
+    "title": "Alice’s Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "artist": "Arthur Rackham",
+    "source": 11,
+    "artSource": 28885,
+    "chapters": [
+      "CHAPTER I. Down the Rabbit-Hole",
+      "CHAPTER II. The Pool of Tears",
+      "CHAPTER III. A Caucus-Race and a Long Tale",
+      "CHAPTER IV. The Rabbit Sends in a Little Bill",
+      "CHAPTER V. Advice from a Caterpillar",
+      "CHAPTER VI. Pig and Pepper",
+      "CHAPTER VII. A Mad Tea-Party",
+      "CHAPTER VIII. The Queen’s Croquet-Ground",
+      "CHAPTER IX. The Mock Turtle’s Story",
+      "CHAPTER X. The Lobster Quadrille",
+      "CHAPTER XI. Who Stole the Tarts?",
+      "CHAPTER XII. Alice’s Evidence"
+    ],
+    "images": [
+      [
+        "art1-1.jpeg"
+      ],
+      [
+        "art2-1.png",
+        "art2-2.jpeg"
+      ],
+      [
+        "art3-1.jpeg",
+        "art3-2.png"
+      ],
+      [
+        "art4-1.jpeg"
+      ],
+      [
+        "art5-1.jpeg",
+        "art5-2.png",
+        "art5-3.png"
+      ],
+      [
+        "art6-1.png",
+        "art6-2.jpeg",
+        "art6-3.jpeg",
+        "art6-4.png",
+        "art6-5.png"
+      ],
+      [
+        "art7-1.jpeg"
+      ],
+      [
+        "art8-1.jpeg",
+        "art8-2.png",
+        "art8-3.png",
+        "art8-4.png"
+      ],
+      [
+        "art9-1.jpeg",
+        "art9-2.png"
+      ],
+      [
+        "art10-1.jpeg",
+        "art10-2.png"
+      ],
+      [
+        "art11-1.jpeg",
+        "art11-2.jpeg"
+      ],
+      [
+        "art12-1.jpeg"
+      ]
+    ],
+    "words": 26371,
+    "version": 1,
+    "bytes": 1224318
+  },
+  {
+    "id": "439e7b5e03bfdde94db17eec7739b003702628d8457c7e3d963a4230d9854894",
+    "resource": "Little Women",
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "artist": "Frank T. Merrill",
+    "source": 37106,
+    "artSource": 37106,
+    "chapters": [
+      "I. Playing Pilgrims.",
+      "II. A Merry Christmas.",
+      "III. The Laurence Boy.",
+      "IV. Burdens.",
+      "V. Being Neighborly.",
+      "VI. Beth finds the Palace Beautiful.",
+      "VII. Amy's Valley of Humiliation.",
+      "VIII. Jo Meets Apollyon.",
+      "IX. Meg goes to Vanity Fair.",
+      "X. The P. C. and P. O.",
+      "XI. Experiments.",
+      "XII. Camp Laurence",
+      "XIII. Castles in the Air.",
+      "XIV. Secrets.",
+      "XV. A Telegram.",
+      "XVI. Letters.",
+      "XVII. Little Faithful.",
+      "XVIII. Dark Days.",
+      "XIX. Amy's Will.",
+      "XX. Confidential.",
+      "XXI. Laurie makes Mischief, and Jo makes Peace.",
+      "XXII. Pleasant Meadows.",
+      "XXIII. Aunt March settles the Question.",
+      "XXIV. Gossip.",
+      "XXV. The First Wedding.",
+      "XXVI. Artistic Attempts.",
+      "XXVII. Literary Lessons.",
+      "XXVIII. Domestic Experiences.",
+      "XXIX. Calls.",
+      "XXX. Consequences.",
+      "XXXI. Our Foreign Correspondent.",
+      "XXXII. Tender Troubles.",
+      "XXXIII. Jo's Journal.",
+      "XXXIV. A Friend.",
+      "XXXV. Heartache.",
+      "XXXVI. Beth's Secret.",
+      "XXXVII. New Impressions.",
+      "XXXVIII. On the Shelf.",
+      "XXXIX. Lazy Laurence.",
+      "XL. The Valley of the Shadow.",
+      "XLI. Learning to Forget.",
+      "XLII. All Alone.",
+      "XLIII. Surprises",
+      "XLIV. My Lord and Lady.",
+      "XLV. Daisy and Demi.",
+      "XLVI. Under the Umbrella.",
+      "XLVII. Harvest Time."
+    ],
+    "images": [
+      [
+        "art1-1.png",
+        "art1-2.png",
+        "art1-3.png",
+        "art1-4.png",
+        "art1-5.png",
+        "art1-6.png",
+        "art1-7.png",
+        "art1-8.png",
+        "art1-9.png"
+      ],
+      [
+        "art2-1.png",
+        "art2-2.png",
+        "art2-3.png",
+        "art2-4.png",
+        "art2-5.png",
+        "art2-6.png",
+        "art2-7.png"
+      ],
+      [
+        "art3-1.png",
+        "art3-2.png",
+        "art3-3.png",
+        "art3-4.png",
+        "art3-5.png",
+        "art3-6.png"
+      ],
+      [
+        "art4-1.png",
+        "art4-2.png",
+        "art4-3.png",
+        "art4-4.png",
+        "art4-5.png",
+        "art4-6.png"
+      ],
+      [
+        "art5-1.png",
+        "art5-2.png",
+        "art5-3.png",
+        "art5-4.png",
+        "art5-5.png",
+        "art5-6.png"
+      ],
+      [
+        "art6-1.png",
+        "art6-2.png",
+        "art6-3.png"
+      ],
+      [
+        "art7-1.png",
+        "art7-2.png",
+        "art7-3.png"
+      ],
+      [
+        "art8-1.png",
+        "art8-2.png",
+        "art8-3.png"
+      ],
+      [
+        "art9-1.png",
+        "art9-2.png",
+        "art9-3.png",
+        "art9-4.png",
+        "art9-5.png"
+      ],
+      [
+        "art10-1.png",
+        "art10-2.png"
+      ],
+      [
+        "art11-1.png",
+        "art11-2.png",
+        "art11-3.png",
+        "art11-4.png",
+        "art11-5.png"
+      ],
+      [
+        "art12-1.png",
+        "art12-2.png",
+        "art12-3.png",
+        "art12-4.png",
+        "art12-5.png",
+        "art12-6.png",
+        "art12-7.png",
+        "art12-8.png",
+        "art12-9.png",
+        "art12-10.png",
+        "art12-11.png",
+        "art12-12.png",
+        "art12-13.png",
+        "art12-14.png"
+      ],
+      [
+        "art13-1.png",
+        "art13-2.png",
+        "art13-3.png",
+        "art13-4.png",
+        "art13-5.png"
+      ],
+      [
+        "art14-1.png",
+        "art14-2.png",
+        "art14-3.png",
+        "art14-4.png"
+      ],
+      [
+        "art15-1.png",
+        "art15-2.png",
+        "art15-3.png",
+        "art15-4.png",
+        "art15-5.png"
+      ],
+      [
+        "art16-1.png",
+        "art16-2.png",
+        "art16-3.png",
+        "art16-4.png",
+        "art16-5.png"
+      ],
+      [
+        "art17-1.png",
+        "art17-2.png",
+        "art17-3.png"
+      ],
+      [
+        "art18-1.png",
+        "art18-2.png"
+      ],
+      [
+        "art19-1.png",
+        "art19-2.png",
+        "art19-3.png",
+        "art19-4.png",
+        "art19-5.png",
+        "art19-6.png",
+        "art19-7.png"
+      ],
+      [
+        "art20-1.png",
+        "art20-2.png"
+      ],
+      [
+        "art21-1.png",
+        "art21-2.png",
+        "art21-3.png",
+        "art21-4.png",
+        "art21-5.png"
+      ],
+      [
+        "art22-1.png",
+        "art22-2.png",
+        "art22-3.png"
+      ],
+      [
+        "art23-1.png",
+        "art23-2.png",
+        "art23-3.png",
+        "art23-4.png",
+        "art23-5.png"
+      ],
+      [
+        "art24-1.png",
+        "art24-2.png",
+        "art24-3.png"
+      ],
+      [
+        "art25-1.png"
+      ],
+      [
+        "art26-1.png",
+        "art26-2.png",
+        "art26-3.png",
+        "art26-4.png"
+      ],
+      [
+        "art27-1.png",
+        "art27-2.png",
+        "art27-3.png"
+      ],
+      [
+        "art28-1.png",
+        "art28-2.png",
+        "art28-3.png",
+        "art28-4.png"
+      ],
+      [
+        "art29-1.png",
+        "art29-2.png",
+        "art29-3.png",
+        "art29-4.png",
+        "art29-5.png"
+      ],
+      [
+        "art30-1.png",
+        "art30-2.png",
+        "art30-3.png"
+      ],
+      [
+        "art31-1.png",
+        "art31-2.png",
+        "art31-3.png",
+        "art31-4.png"
+      ],
+      [
+        "art32-1.png",
+        "art32-2.png",
+        "art32-3.png"
+      ],
+      [
+        "art33-1.png",
+        "art33-2.png",
+        "art33-3.png",
+        "art33-4.png",
+        "art33-5.png",
+        "art33-6.png"
+      ],
+      [
+        "art34-1.png",
+        "art34-2.png",
+        "art34-3.png",
+        "art34-4.png"
+      ],
+      [
+        "art35-1.png",
+        "art35-2.png",
+        "art35-3.png",
+        "art35-4.png"
+      ],
+      [
+        "art36-1.png",
+        "art36-2.png"
+      ],
+      [
+        "art37-1.png",
+        "art37-2.png"
+      ],
+      [
+        "art38-1.png",
+        "art38-2.png",
+        "art38-3.png",
+        "art38-4.png"
+      ],
+      [
+        "art39-1.png",
+        "art39-2.png",
+        "art39-3.png",
+        "art39-4.png"
+      ],
+      [
+        "art40-1.png",
+        "art40-2.png"
+      ],
+      [
+        "art41-1.png",
+        "art41-2.png",
+        "art41-3.png",
+        "art41-4.png"
+      ],
+      [
+        "art42-1.png",
+        "art42-2.png"
+      ],
+      [
+        "art43-1.png",
+        "art43-2.png",
+        "art43-3.png",
+        "art43-4.png"
+      ],
+      [
+        "art44-1.png",
+        "art44-2.png",
+        "art44-3.png"
+      ],
+      [
+        "art45-1.png",
+        "art45-2.png",
+        "art45-3.png",
+        "art45-4.png"
+      ],
+      [
+        "art46-1.png",
+        "art46-2.png",
+        "art46-3.png",
+        "art46-4.png",
+        "art46-5.png"
+      ],
+      [
+        "art47-1.png",
+        "art47-2.png",
+        "art47-3.png",
+        "art47-4.png",
+        "art47-5.png"
+      ]
+    ],
+    "words": 185973,
+    "version": 1,
+    "bytes": 16606058
+  },
+  {
+    "id": "e745f17e372c9448ada8ce69e1b579b3d03430831844bcac2b89973bbf31ee02",
+    "resource": "Frankenstein",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "artist": "Theodor von Holst · 1831 frontispiece",
+    "source": 84,
+    "artSource": 0,
+    "chapters": [
+      "Letter 1",
+      "Letter 2",
+      "Letter 3",
+      "Letter 4",
+      "Chapter 1",
+      "Chapter 2",
+      "Chapter 3",
+      "Chapter 4",
+      "Chapter 5",
+      "Chapter 6",
+      "Chapter 7",
+      "Chapter 8",
+      "Chapter 9",
+      "Chapter 10",
+      "Chapter 11",
+      "Chapter 12",
+      "Chapter 13",
+      "Chapter 14",
+      "Chapter 15",
+      "Chapter 16",
+      "Chapter 17",
+      "Chapter 18",
+      "Chapter 19",
+      "Chapter 20",
+      "Chapter 21",
+      "Chapter 22",
+      "Chapter 23",
+      "Chapter 24"
+    ],
+    "images": [
+      [
+        "art1-1.jpeg"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "words": 74919,
+    "version": 1,
+    "bytes": 405419
+  },
+  {
+    "id": "26901a792e69946611638a2fbd14073efaaae7e9c2c795395f8e6acebc5cf17e",
+    "resource": "The War of the Worlds",
+    "title": "The War of the Worlds",
+    "author": "H. G. Wells",
+    "artist": "Henrique Alvim Corrêa",
+    "source": 36,
+    "artSource": 60656,
+    "chapters": [
+      "I. THE EVE OF THE WAR.",
+      "II. THE FALLING STAR.",
+      "III. ON HORSELL COMMON.",
+      "IV. THE CYLINDER OPENS.",
+      "V. THE HEAT-RAY.",
+      "VI. THE HEAT-RAY IN THE CHOBHAM ROAD.",
+      "VII. HOW I REACHED HOME.",
+      "VIII. FRIDAY NIGHT.",
+      "IX. THE FIGHTING BEGINS.",
+      "X. IN THE STORM.",
+      "XI. AT THE WINDOW.",
+      "XII. WHAT I SAW OF THE DESTRUCTION OF WEYBRIDGE AND SHEPPERTON.",
+      "XIII. HOW I FELL IN WITH THE CURATE.",
+      "XIV. IN LONDON.",
+      "XV. WHAT HAD HAPPENED IN SURREY.",
+      "XVI. THE EXODUS FROM LONDON.",
+      "XVII. THE “THUNDER CHILD”.",
+      "I. UNDER FOOT.",
+      "II. WHAT WE SAW FROM THE RUINED HOUSE.",
+      "III. THE DAYS OF IMPRISONMENT.",
+      "IV. THE DEATH OF THE CURATE.",
+      "V. THE STILLNESS.",
+      "VI. THE WORK OF FIFTEEN DAYS.",
+      "VII. THE MAN ON PUTNEY HILL.",
+      "VIII. DEAD LONDON.",
+      "IX. WRECKAGE.",
+      "X. THE EPILOGUE."
+    ],
+    "images": [
+      [
+        "art1-1.jpeg",
+        "art1-2.jpeg",
+        "art1-3.jpeg"
+      ],
+      [
+        "art2-1.jpeg",
+        "art2-2.jpeg",
+        "art2-3.jpeg"
+      ],
+      [
+        "art3-1.jpeg",
+        "art3-2.jpeg",
+        "art3-3.jpeg"
+      ],
+      [
+        "art4-1.jpeg",
+        "art4-2.jpeg",
+        "art4-3.jpeg"
+      ],
+      [
+        "art5-1.jpeg",
+        "art5-2.jpeg",
+        "art5-3.jpeg",
+        "art5-4.jpeg"
+      ],
+      [
+        "art6-1.jpeg",
+        "art6-2.jpeg",
+        "art6-3.jpeg"
+      ],
+      [
+        "art7-1.jpeg",
+        "art7-2.jpeg",
+        "art7-3.jpeg"
+      ],
+      [
+        "art8-1.jpeg",
+        "art8-2.jpeg",
+        "art8-3.jpeg"
+      ],
+      [
+        "art9-1.jpeg",
+        "art9-2.jpeg",
+        "art9-3.jpeg"
+      ],
+      [
+        "art10-1.jpeg",
+        "art10-2.jpeg",
+        "art10-3.jpeg"
+      ],
+      [
+        "art11-1.jpeg",
+        "art11-2.jpeg",
+        "art11-3.jpeg"
+      ],
+      [
+        "art12-1.jpeg",
+        "art12-2.jpeg",
+        "art12-3.jpeg",
+        "art12-4.jpeg",
+        "art12-5.jpeg",
+        "art12-6.jpeg",
+        "art12-7.jpeg"
+      ],
+      [
+        "art13-1.jpeg",
+        "art13-2.jpeg",
+        "art13-3.jpeg"
+      ],
+      [
+        "art14-1.jpeg",
+        "art14-2.jpeg",
+        "art14-3.jpeg",
+        "art14-4.jpeg",
+        "art14-5.jpeg",
+        "art14-6.jpeg",
+        "art14-7.jpeg",
+        "art14-8.jpeg",
+        "art14-9.jpeg"
+      ],
+      [
+        "art15-1.jpeg",
+        "art15-2.jpeg",
+        "art15-3.jpeg",
+        "art15-4.jpeg",
+        "art15-5.jpeg",
+        "art15-6.jpeg"
+      ],
+      [
+        "art16-1.jpeg",
+        "art16-2.jpeg",
+        "art16-3.jpeg",
+        "art16-4.jpeg",
+        "art16-5.jpeg",
+        "art16-6.jpeg",
+        "art16-7.jpeg",
+        "art16-8.jpeg"
+      ],
+      [
+        "art17-1.jpeg",
+        "art17-2.jpeg",
+        "art17-3.jpeg",
+        "art17-4.jpeg",
+        "art17-5.jpeg",
+        "art17-6.jpeg",
+        "art17-7.jpeg",
+        "art17-8.jpeg",
+        "art17-9.jpeg"
+      ],
+      [
+        "art18-1.jpeg",
+        "art18-2.jpeg",
+        "art18-3.jpeg",
+        "art18-4.jpeg",
+        "art18-5.jpeg"
+      ],
+      [
+        "art19-1.jpeg",
+        "art19-2.jpeg",
+        "art19-3.jpeg",
+        "art19-4.jpeg",
+        "art19-5.jpeg",
+        "art19-6.jpeg",
+        "art19-7.jpeg",
+        "art19-8.jpeg",
+        "art19-9.jpeg"
+      ],
+      [
+        "art20-1.jpeg",
+        "art20-2.jpeg",
+        "art20-3.jpeg",
+        "art20-4.jpeg",
+        "art20-5.jpeg"
+      ],
+      [
+        "art21-1.jpeg"
+      ],
+      [
+        "art22-1.jpeg",
+        "art22-2.jpeg",
+        "art22-3.jpeg"
+      ],
+      [
+        "art23-1.jpeg",
+        "art23-2.jpeg",
+        "art23-3.jpeg",
+        "art23-4.jpeg"
+      ],
+      [
+        "art24-1.jpeg",
+        "art24-2.jpeg",
+        "art24-3.jpeg",
+        "art24-4.jpeg",
+        "art24-5.jpeg",
+        "art24-6.jpeg",
+        "art24-7.jpeg",
+        "art24-8.jpeg",
+        "art24-9.jpeg"
+      ],
+      [
+        "art25-1.jpeg",
+        "art25-2.jpeg",
+        "art25-3.jpeg",
+        "art25-4.jpeg",
+        "art25-5.jpeg",
+        "art25-6.jpeg",
+        "art25-7.jpeg"
+      ],
+      [
+        "art26-1.jpeg",
+        "art26-2.jpeg",
+        "art26-3.jpeg",
+        "art26-4.jpeg",
+        "art26-5.jpeg",
+        "art26-6.jpeg",
+        "art26-7.jpeg"
+      ],
+      [
+        "art27-1.jpeg",
+        "art27-2.jpeg",
+        "art27-3.jpeg",
+        "art27-4.jpeg",
+        "art27-5.jpeg",
+        "art27-6.jpeg"
+      ]
+    ],
+    "words": 59738,
+    "version": 1,
+    "bytes": 6171269
+  }
+]
