@@ -1,0 +1,830 @@
+[
+  {
+    "id": "3bf76728eb560a60c0447d05a9bfc737b4e15c51ca385caf4874d68c4f0b7215",
+    "resource": "The Tale of Peter Rabbit",
+    "title": "The Tale of Peter Rabbit",
+    "author": "Beatrix Potter",
+    "artist": "Beatrix Potter",
+    "source": 14838,
+    "artSource": 14838,
+    "chapters": [
+      "The Tale of Peter Rabbit"
+    ],
+    "images": [
+      [
+        "i0_0.jpeg",
+        "i0_1.jpeg",
+        "i0_2.jpeg",
+        "i0_3.jpeg",
+        "i0_4.jpeg",
+        "i0_5.jpeg",
+        "i0_6.jpeg",
+        "i0_7.jpeg",
+        "i0_8.jpeg",
+        "i0_9.jpeg",
+        "i0_10.jpeg",
+        "i0_11.jpeg",
+        "i0_12.jpeg",
+        "i0_13.jpeg",
+        "i0_14.jpeg",
+        "i0_15.jpeg",
+        "i0_16.jpeg",
+        "i0_17.jpeg",
+        "i0_18.jpeg",
+        "i0_19.jpeg",
+        "i0_20.jpeg",
+        "i0_21.jpeg",
+        "i0_22.jpeg",
+        "i0_23.jpeg",
+        "i0_24.jpeg",
+        "i0_25.jpeg",
+        "i0_26.jpeg"
+      ]
+    ],
+    "bytes": 1305323,
+    "version": 1,
+    "words": 948,
+    "children": {
+      "age": "4–7",
+      "theme": "Listening and making safe choices",
+      "stories": [
+        {
+          "offsets": [
+            0,
+            92,
+            165,
+            335,
+            385,
+            507,
+            596,
+            684,
+            750,
+            803,
+            865,
+            989,
+            1154,
+            1367,
+            1514,
+            1636,
+            1748,
+            1956,
+            2117,
+            2332,
+            2637,
+            2981,
+            3309,
+            3560,
+            3712,
+            3933,
+            4096
+          ],
+          "lesson": "Peter’s curiosity led him into danger. A warning can be a way of looking after someone.",
+          "questions": [
+            "What made the garden so tempting to Peter?",
+            "Where could Peter explore safely with his sisters?"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "098ce25730fe82fcc294b663164676958a376bcb3ce722d1914bf14b71bd1d4c",
+    "resource": "The Little Red Hen",
+    "title": "The Little Red Hen",
+    "author": "Florence White Williams",
+    "artist": "Florence White Williams",
+    "source": 18735,
+    "artSource": 18735,
+    "chapters": [
+      "The Little Red Hen"
+    ],
+    "images": [
+      [
+        "i0_0.jpeg",
+        "i0_1.jpeg",
+        "i0_2.jpeg",
+        "i0_3.jpeg",
+        "i0_4.jpeg",
+        "i0_5.jpeg",
+        "i0_6.jpeg",
+        "i0_7.jpeg",
+        "i0_8.jpeg",
+        "i0_9.jpeg",
+        "i0_10.jpeg",
+        "i0_11.jpeg",
+        "i0_12.jpeg",
+        "i0_13.jpeg",
+        "i0_14.jpeg",
+        "i0_15.jpeg",
+        "i0_16.jpeg",
+        "i0_17.jpeg",
+        "i0_18.jpeg",
+        "i0_19.jpeg",
+        "i0_20.jpeg",
+        "i0_21.jpeg"
+      ]
+    ],
+    "bytes": 1386583,
+    "version": 1,
+    "words": 1294,
+    "children": {
+      "age": "4–7",
+      "theme": "Helping and fairness",
+      "stories": [
+        {
+          "offsets": [
+            0,
+            137,
+            391,
+            578,
+            888,
+            1195,
+            1412,
+            1462,
+            1647,
+            1883,
+            2228,
+            2653,
+            2839,
+            2934,
+            3212,
+            3416,
+            4114,
+            4224,
+            4729,
+            5080,
+            5260,
+            5481
+          ],
+          "lesson": "The bread took many small jobs. The hen had to do them all herself.",
+          "questions": [
+            "Which job would you have chosen to help with?",
+            "What would be a fair way to share the next loaf?"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "c62ce6ceb1bed9558a9618b09a51118267fd011d2a80c08e81b455a6658afe32",
+    "resource": "The Tale of Tom Kitten",
+    "title": "The Tale of Tom Kitten",
+    "author": "Beatrix Potter",
+    "artist": "Beatrix Potter",
+    "source": 14837,
+    "artSource": 14837,
+    "chapters": [
+      "The Tale of Tom Kitten"
+    ],
+    "images": [
+      [
+        "i0_0.jpeg",
+        "i0_1.jpeg",
+        "i0_2.jpeg",
+        "i0_3.jpeg",
+        "i0_4.jpeg",
+        "i0_5.jpeg",
+        "i0_6.jpeg",
+        "i0_7.jpeg",
+        "i0_8.jpeg",
+        "i0_9.jpeg",
+        "i0_10.jpeg",
+        "i0_11.jpeg",
+        "i0_12.jpeg",
+        "i0_13.jpeg",
+        "i0_14.jpeg",
+        "i0_15.jpeg",
+        "i0_16.jpeg",
+        "i0_17.jpeg",
+        "i0_18.jpeg",
+        "i0_19.jpeg",
+        "i0_20.jpeg",
+        "i0_21.jpeg",
+        "i0_22.jpeg",
+        "i0_23.jpeg",
+        "i0_24.jpeg"
+      ]
+    ],
+    "bytes": 958705,
+    "version": 1,
+    "words": 691,
+    "children": {
+      "age": "4–7",
+      "theme": "Honesty and mistakes",
+      "stories": [
+        {
+          "offsets": [
+            0,
+            310,
+            354,
+            396,
+            448,
+            643,
+            726,
+            993,
+            1098,
+            1301,
+            1443,
+            1569,
+            1748,
+            1837,
+            1923,
+            2133,
+            2212,
+            2317,
+            2415,
+            2494,
+            2556,
+            2749,
+            2797,
+            2977,
+            3071
+          ],
+          "lesson": "Tom’s clothes are lost, and his mother makes up an excuse. Telling the truth can be hard when we feel embarrassed.",
+          "questions": [
+            "What could Tom have said about the ducks?",
+            "How could the kittens help put things right?"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "11204302246ca369c587364e678c9e3f452ac52d4a7a952892737a7a0cfae654",
+    "resource": "The Tale of Benjamin Bunny",
+    "title": "The Tale of Benjamin Bunny",
+    "author": "Beatrix Potter",
+    "artist": "Beatrix Potter",
+    "source": 14407,
+    "artSource": 14407,
+    "chapters": [
+      "The Tale of Benjamin Bunny"
+    ],
+    "images": [
+      [
+        "i0_0.jpeg",
+        "i0_1.jpeg",
+        "i0_2.jpeg",
+        "i0_3.jpeg",
+        "i0_4.jpeg",
+        "i0_5.jpeg",
+        "i0_6.jpeg",
+        "i0_7.jpeg",
+        "i0_8.jpeg",
+        "i0_9.jpeg",
+        "i0_10.jpeg",
+        "i0_11.jpeg",
+        "i0_12.jpeg",
+        "i0_13.jpeg",
+        "i0_14.jpeg",
+        "i0_15.jpeg",
+        "i0_16.jpeg",
+        "i0_17.jpeg",
+        "i0_18.jpeg",
+        "i0_19.jpeg",
+        "i0_20.jpeg",
+        "i0_21.jpeg",
+        "i0_22.jpeg",
+        "i0_23.jpeg",
+        "i0_24.jpeg",
+        "i0_25.jpeg"
+      ]
+    ],
+    "bytes": 4694112,
+    "version": 1,
+    "words": 1118,
+    "children": {
+      "age": "5–8",
+      "theme": "Friendship and judgment · includes a whipping",
+      "stories": [
+        {
+          "offsets": [
+            0,
+            187,
+            352,
+            667,
+            787,
+            872,
+            1213,
+            1412,
+            1631,
+            1850,
+            1944,
+            2233,
+            2381,
+            2620,
+            2702,
+            2984,
+            3031,
+            3189,
+            3356,
+            3487,
+            3759,
+            4014,
+            4229,
+            4413,
+            4475,
+            4785
+          ],
+          "lesson": "A friend can help by noticing when someone feels afraid.",
+          "questions": [
+            "How could Benjamin tell that Peter wanted to leave?",
+            "What could you say if a friend wanted to do something unsafe?"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3a756d6d0f71e32fb97ac567b9e4a1a5a1b745030411a6a4e9392f253f101a11",
+    "resource": "The Tailor of Gloucester",
+    "title": "The Tailor of Gloucester",
+    "author": "Beatrix Potter",
+    "artist": "Beatrix Potter",
+    "source": 14868,
+    "artSource": 14868,
+    "chapters": [
+      "The Tailor of Gloucester"
+    ],
+    "images": [
+      [
+        "i0_0.jpeg",
+        "i0_1.jpeg",
+        "i0_2.jpeg",
+        "i0_3.jpeg",
+        "i0_4.jpeg",
+        "i0_5.jpeg",
+        "i0_6.jpeg",
+        "i0_7.jpeg",
+        "i0_8.jpeg",
+        "i0_9.jpeg",
+        "i0_10.jpeg",
+        "i0_11.jpeg",
+        "i0_12.jpeg",
+        "i0_13.jpeg",
+        "i0_14.jpeg",
+        "i0_15.jpeg",
+        "i0_16.jpeg",
+        "i0_17.jpeg",
+        "i0_18.jpeg",
+        "i0_19.jpeg",
+        "i0_20.jpeg",
+        "i0_21.jpeg",
+        "i0_22.jpeg",
+        "i0_23.jpeg",
+        "i0_24.jpeg",
+        "i0_25.jpeg",
+        "i0_26.jpeg"
+      ]
+    ],
+    "bytes": 2674447,
+    "version": 1,
+    "words": 2708,
+    "children": {
+      "age": "6–9",
+      "theme": "Kindness and gratitude",
+      "stories": [
+        {
+          "offsets": [
+            0,
+            423,
+            582,
+            763,
+            1421,
+            2197,
+            2430,
+            2988,
+            3713,
+            3979,
+            4533,
+            4889,
+            5511,
+            5922,
+            6813,
+            6916,
+            7430,
+            7926,
+            8385,
+            8804,
+            9289,
+            9814,
+            10382,
+            10809,
+            11585,
+            11764,
+            12125
+          ],
+          "lesson": "The tailor freed the mice without expecting a reward. They found a way to thank him.",
+          "questions": [
+            "What made the mice especially good at helping the tailor?",
+            "What small thing could you do to thank someone today?"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "98c9c80775d3c675e627cd69de409f2ef44cc0968e9f9705387b3f999fef4ead",
+    "resource": "The Three Little Pigs",
+    "title": "The Three Little Pigs",
+    "author": "Traditional",
+    "artist": "L. Leslie Brooke",
+    "source": 18155,
+    "artSource": 18155,
+    "chapters": [
+      "The Three Little Pigs"
+    ],
+    "images": [
+      [
+        "i0_0.jpeg",
+        "i0_1.jpeg",
+        "i0_2.jpeg",
+        "i0_3.jpeg",
+        "i0_4.jpeg",
+        "i0_5.jpeg",
+        "i0_6.jpeg",
+        "i0_7.jpeg",
+        "i0_8.jpeg",
+        "i0_9.jpeg",
+        "i0_10.jpeg",
+        "i0_11.jpeg",
+        "i0_12.jpeg",
+        "i0_13.jpeg"
+      ]
+    ],
+    "bytes": 406162,
+    "version": 1,
+    "words": 956,
+    "children": {
+      "age": "5–8",
+      "theme": "Planning ahead · original story includes scary scenes",
+      "stories": [
+        {
+          "offsets": [
+            0,
+            113,
+            531,
+            904,
+            1223,
+            1659,
+            1875,
+            2166,
+            2493,
+            2629,
+            2811,
+            3137,
+            3375,
+            3481
+          ],
+          "lesson": "The last pig took time to build a strong house and kept thinking ahead.",
+          "questions": [
+            "What did the bricks change for the little pig?",
+            "What is something you would take extra time to build?"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "bf71a1216835e14e5bc26a8583eb1855f853a0bafc43b906559f7a47d37d8f1e",
+    "resource": "The Velveteen Rabbit",
+    "title": "The Velveteen Rabbit",
+    "author": "Margery Williams",
+    "artist": "William Nicholson",
+    "source": 11757,
+    "artSource": 11757,
+    "chapters": [
+      "The Velveteen Rabbit"
+    ],
+    "images": [
+      [
+        "i0_0.jpeg",
+        "i0_1.jpeg",
+        "i0_2.jpeg",
+        "i0_3.jpeg",
+        "i0_4.jpeg",
+        "i0_5.jpeg",
+        "i0_6.jpeg"
+      ]
+    ],
+    "bytes": 444880,
+    "version": 1,
+    "words": 3873,
+    "children": {
+      "age": "5–9",
+      "theme": "Love and belonging · illness and loss",
+      "stories": [
+        {
+          "offsets": [
+            0,
+            1582,
+            4065,
+            6316,
+            9974,
+            14139,
+            15811
+          ],
+          "lesson": "The rabbit grew shabby because the boy loved him so much.",
+          "questions": [
+            "Why did the boy still want his old rabbit?",
+            "What is something you love more because of the memories it holds?"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "c24f07e5d3e31ef37f3d5acedd2aeac3238edbb6cca9f418cd91e64b5f6b8977",
+    "resource": "The Golden Goose",
+    "title": "The Golden Goose",
+    "author": "Brothers Grimm",
+    "artist": "L. Leslie Brooke",
+    "source": 15661,
+    "artSource": 15661,
+    "chapters": [
+      "The Golden Goose"
+    ],
+    "images": [
+      [
+        "i0_0.jpeg",
+        "i0_1.png",
+        "i0_2.jpeg",
+        "i0_3.jpeg",
+        "i0_4.jpeg",
+        "i0_5.png",
+        "i0_6.jpeg",
+        "i0_7.png",
+        "i0_8.jpeg",
+        "i0_9.png",
+        "i0_10.jpeg",
+        "i0_11.png",
+        "i0_12.png"
+      ]
+    ],
+    "bytes": 676108,
+    "version": 1,
+    "words": 1691,
+    "children": {
+      "age": "6–10",
+      "theme": "Generosity · selected tale",
+      "stories": [
+        {
+          "offsets": [
+            0,
+            749,
+            1167,
+            2357,
+            3150,
+            3905,
+            4186,
+            5134,
+            5214,
+            5900,
+            6016,
+            6434,
+            6640
+          ],
+          "lesson": "The youngest brother shared his simple meal even though he had very little.",
+          "questions": [
+            "What did the youngest brother do differently from his brothers?",
+            "What could you share if you had no money to spend?"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "39016661a5aa33a664f4d8ad7c72ece392931fc5c9f6cc04a73592d76560935b",
+    "resource": "Aesop for Children · Ten Fables",
+    "title": "Aesop for Children · Ten Fables",
+    "author": "Aesop",
+    "artist": "Milo Winter",
+    "source": 19994,
+    "artSource": 19994,
+    "chapters": [
+      "The Lion and the Mouse",
+      "The Hare and the Tortoise",
+      "The Crow and the Pitcher",
+      "The Ant and the Dove",
+      "The Shepherd Boy and the Wolf",
+      "The North Wind and the Sun",
+      "The Dog and His Reflection",
+      "The Fox and the Grapes",
+      "Belling the Cat",
+      "The Ants and the Grasshopper"
+    ],
+    "images": [
+      [
+        "i0_0.jpeg"
+      ],
+      [
+        "i1_0.jpeg"
+      ],
+      [
+        "i2_0.jpeg"
+      ],
+      [
+        "i3_0.jpeg"
+      ],
+      [
+        "i4_0.jpeg"
+      ],
+      [
+        "i5_0.jpeg",
+        "i5_1.jpeg"
+      ],
+      [
+        "i6_0.jpeg"
+      ],
+      [
+        "i7_0.jpeg"
+      ],
+      [
+        "i8_0.jpeg"
+      ],
+      [
+        "i9_0.jpeg"
+      ]
+    ],
+    "bytes": 1019619,
+    "version": 1,
+    "words": 1756,
+    "children": {
+      "age": "5–10",
+      "theme": "Kindness, patience and good judgment",
+      "stories": [
+        {
+          "offsets": [
+            0
+          ],
+          "lesson": "A small friend can make a big difference.",
+          "questions": [
+            "Why did the lion laugh at the mouse’s promise?",
+            "What can you do that a bigger person might find hard?"
+          ]
+        },
+        {
+          "offsets": [
+            0
+          ],
+          "lesson": "The tortoise kept going even when winning looked impossible.",
+          "questions": [
+            "When did the hare stop paying attention?",
+            "What could you practice a little each day?"
+          ]
+        },
+        {
+          "offsets": [
+            0
+          ],
+          "lesson": "Small steps can solve a big problem.",
+          "questions": [
+            "Why did dropping stones help the crow drink?",
+            "What else could you try if you were the crow?"
+          ]
+        },
+        {
+          "offsets": [
+            0
+          ],
+          "lesson": "The dove and the ant each helped in their own way.",
+          "questions": [
+            "How did the dove use a leaf to help?",
+            "Who helped you today, and how could you thank them?"
+          ]
+        },
+        {
+          "offsets": [
+            0
+          ],
+          "lesson": "Trust grows when people can count on what we say.",
+          "questions": [
+            "Why did the villagers stop coming?",
+            "How could the boy begin to earn their trust again?"
+          ]
+        },
+        {
+          "offsets": [
+            0,
+            531
+          ],
+          "lesson": "Gentleness can work where force fails.",
+          "questions": [
+            "What happened when the wind blew harder?",
+            "How could you ask kindly for something you need?"
+          ]
+        },
+        {
+          "offsets": [
+            0
+          ],
+          "lesson": "Wanting more made the dog forget what he already had.",
+          "questions": [
+            "What did the dog think he saw?",
+            "What is something you are glad you already have?"
+          ]
+        },
+        {
+          "offsets": [
+            0
+          ],
+          "lesson": "It can be hard to admit that we are disappointed.",
+          "questions": [
+            "Did the fox really know how the grapes tasted?",
+            "What could the fox have said instead?"
+          ]
+        },
+        {
+          "offsets": [
+            0
+          ],
+          "lesson": "A good plan needs a safe way to carry it out.",
+          "questions": [
+            "Which question made the mice stop celebrating?",
+            "Can you invent a safer warning system for them?"
+          ]
+        },
+        {
+          "offsets": [
+            0
+          ],
+          "lesson": "Planning ahead matters. We can also notice when a neighbor needs help.",
+          "questions": [
+            "What could the grasshopper do differently next summer?",
+            "How could the ants help without running out of food?"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "850747f1cd7662fac964e2dfbe63e8ecde7ddd54057e2635a8e41147e01968d9",
+    "resource": "The Happy Prince and The Selfish Giant",
+    "title": "The Happy Prince and The Selfish Giant",
+    "author": "Oscar Wilde",
+    "artist": "Charles Robinson",
+    "source": 30120,
+    "artSource": 30120,
+    "chapters": [
+      "The Happy Prince",
+      "The Selfish Giant"
+    ],
+    "images": [
+      [
+        "i0_0.png",
+        "i0_1.jpeg",
+        "i0_2.png",
+        "i0_3.jpeg",
+        "i0_4.png",
+        "i0_5.jpeg",
+        "i0_6.png"
+      ],
+      [
+        "i1_0.png",
+        "i1_1.png",
+        "i1_2.jpeg",
+        "i1_3.png",
+        "i1_4.jpeg"
+      ]
+    ],
+    "bytes": 419247,
+    "version": 1,
+    "words": 5125,
+    "children": {
+      "age": "8–12",
+      "theme": "Compassion and generosity · two stories about loss",
+      "stories": [
+        {
+          "offsets": [
+            0,
+            3236,
+            5737,
+            7134,
+            9236,
+            11477,
+            13497
+          ],
+          "lesson": "The Prince noticed people in need, and the swallow chose to help them.",
+          "questions": [
+            "Why did the statue become less beautiful as the Prince did more good?",
+            "What might you notice if you looked at your neighborhood from high above?"
+          ]
+        },
+        {
+          "offsets": [
+            0,
+            1237,
+            3061,
+            4925,
+            5936
+          ],
+          "lesson": "The garden came alive when the Giant made room for others.",
+          "questions": [
+            "What changed the Giant’s mind about the wall?",
+            "How can you make someone new feel welcome at playtime?"
+          ]
+        }
+      ]
+    }
+  }
+]
