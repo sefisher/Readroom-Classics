@@ -826,5 +826,130 @@
         }
       ]
     }
+  },
+  {
+    "id": "2170a565352fd29dbcfb13087a7572514bf7dc9e329a233631684852b88a40db",
+    "resource": "A Bed for Baby Jesus",
+    "title": "A Bed for Baby Jesus",
+    "author": "FreeSpeak Reader",
+    "artist": "Historical illustrations, including Frederick Richardson",
+    "source": 45716,
+    "artSource": 45716,
+    "chapters": [
+      "A Bed for Baby Jesus"
+    ],
+    "images": [
+      [
+        "art0.jpg",
+        "art1.jpg",
+        "art2.jpg"
+      ]
+    ],
+    "bytes": 347940,
+    "version": 1,
+    "words": 105,
+    "children": {
+      "age": "2–5",
+      "theme": "Welcoming Jesus · Luke 2",
+      "season": "Christmas",
+      "stories": [
+        {
+          "offsets": [
+            0,
+            162,
+            301
+          ],
+          "lesson": "The shepherds shared the happy news that Jesus was born.",
+          "questions": [
+            "Can you rock your arms like you’re holding a baby?",
+            "Who would you tell the good news?"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "834f6e6eaf7623cb3322395142113858f9d150d922ae19e74c47533e51f5eb39",
+    "resource": "Shh! It’s Christmas Eve",
+    "title": "Shh! It’s Christmas Eve",
+    "author": "FreeSpeak Reader",
+    "artist": "Jessie Willcox Smith",
+    "source": 17135,
+    "artSource": 17135,
+    "chapters": [
+      "Shh! It’s Christmas Eve"
+    ],
+    "images": [
+      [
+        "art0.jpg",
+        "art1.jpg",
+        "art2.jpg",
+        "art3.jpg",
+        "art4.jpg"
+      ]
+    ],
+    "bytes": 144126,
+    "version": 1,
+    "words": 106,
+    "children": {
+      "age": "2–5",
+      "theme": "A quiet surprise · after Clement C. Moore",
+      "season": "Christmas",
+      "stories": [
+        {
+          "offsets": [
+            0,
+            88,
+            161,
+            221,
+            342
+          ],
+          "lesson": "Santa remembered even the smallest friend.",
+          "questions": [
+            "Can you wave like Teddy?",
+            "Who could you surprise with something small?"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "74277c37d1c75f131a31ee63d9103e47470e66e3818c0accc11285aeefcc2ade",
+    "resource": "A Surprise for Santa",
+    "title": "A Surprise for Santa",
+    "author": "FreeSpeak Reader",
+    "artist": "Frederick Richardson",
+    "source": 69416,
+    "artSource": 69416,
+    "chapters": [
+      "A Surprise for Santa"
+    ],
+    "images": [
+      [
+        "art0.jpg",
+        "art1.jpg"
+      ]
+    ],
+    "bytes": 511724,
+    "version": 1,
+    "words": 95,
+    "children": {
+      "age": "2–5",
+      "theme": "Giving thanks · after Georgene Faulkner",
+      "season": "Christmas",
+      "stories": [
+        {
+          "offsets": [
+            0,
+            110
+          ],
+          "lesson": "A thank you can be a gift.",
+          "questions": [
+            "Can you make a tiny bell sound?",
+            "Who helped you today? What could you say to them?"
+          ]
+        }
+      ]
+    }
   }
 ]
